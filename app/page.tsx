@@ -372,9 +372,7 @@ export default function HomePage() {
               className="text-center lg:text-left"
             >
               <motion.div variants={bounceIn} className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-[#FF6B6B]/20 text-[#FF6B6B] text-sm font-bold px-4 py-2 rounded-full shadow-sm mb-6">
-                <Sparkles className="w-4 h-4" />
-                Over 1,200 toys for every age
-              </motion.div>
+                <Sparkles className="w-4 h-4" />Where PlayComes</motion.div>
 
               <motion.h1
                 variants={fadeInUp}
