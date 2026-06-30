@@ -387,7 +387,7 @@ export default function HomePage() {
                 variants={fadeInUp}
                 className="text-lg text-gray-600 leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8 text-pretty"
               >
-                Safe, joyful, and educational toys handpicked by child development experts. From first rattles to rocket kits,
+                Safe, joyful, and educational toys handpicked by child development experts. From first rattles to rocket kits, and enjoy with us
               </motion.p>
 
               <motion.div
